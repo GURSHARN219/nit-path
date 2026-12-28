@@ -14,7 +14,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 1791,
+      "endMs": 3613
     },
     {
       "id": "ardas_2",
@@ -26,7 +28,9 @@
       "source": "ikOankaar vaahiguroo jee kee fateh ||",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 3613,
+      "endMs": 5909
     },
     {
       "id": "ardas_3",
@@ -38,7 +42,9 @@
       "source": "sree bhagautee jee sahai ||",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 5909,
+      "endMs": 8656
     },
     {
       "id": "ardas_4",
@@ -50,7 +56,9 @@
       "source": "vaar sree bhagautee jee kee ||",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 8656,
+      "endMs": 9995
     },
     {
       "id": "ardas_5",
@@ -62,7 +70,9 @@
       "source": "paatisaahee 10 ||",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 9995,
+      "endMs": 12480
     },
     {
       "id": "ardas_6",
@@ -74,7 +84,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 12480,
+      "endMs": 14832
     },
     {
       "id": "ardas_7",
@@ -86,7 +98,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 14832,
+      "endMs": 18843
     },
     {
       "id": "ardas_8",
@@ -98,7 +112,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 18843,
+      "endMs": 21257
     },
     {
       "id": "ardas_9",
@@ -110,7 +126,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 21257,
+      "endMs": 24447
     },
     {
       "id": "ardas_10",
@@ -122,7 +140,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 24447,
+      "endMs": 27067
     },
     {
       "id": "ardas_11",
@@ -134,7 +154,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 27067,
+      "endMs": 27985
     },
     {
       "id": "ardas_12",
@@ -146,7 +168,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 27985,
+      "endMs": 32793
     },
     {
       "id": "ardas_13",
@@ -158,7 +182,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 32793,
+      "endMs": 42320
     },
     {
       "id": "ardas_14",
@@ -170,7 +196,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 42320,
+      "endMs": 60072
     },
     {
       "id": "ardas_15",
@@ -182,7 +210,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 60072,
+      "endMs": 84569
     },
     {
       "id": "ardas_16",
@@ -194,7 +224,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 84569,
+      "endMs": 90293
     },
     {
       "id": "ardas_17",
@@ -206,7 +238,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 90293,
+      "endMs": 101401
     },
     {
       "id": "ardas_18",
@@ -218,7 +252,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 101401,
+      "endMs": 114931
     },
     {
       "id": "ardas_19",
@@ -230,7 +266,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 114931,
+      "endMs": 132443
     },
     {
       "id": "ardas_20",
@@ -242,7 +280,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 132443,
+      "endMs": 136836
     },
     {
       "id": "ardas_21",
@@ -254,7 +294,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 136836,
+      "endMs": 139417
     },
     {
       "id": "ardas_22",
@@ -266,7 +308,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 139417,
+      "endMs": 158263
     },
     {
       "id": "ardas_23",
@@ -278,7 +322,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 158263,
+      "endMs": 164776
     },
     {
       "id": "ardas_24",
@@ -290,7 +336,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 164776,
+      "endMs": 168178
     },
     {
       "id": "ardas_25",
@@ -302,7 +350,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 168178,
+      "endMs": 170630
     },
     {
       "id": "ardas_26",
@@ -314,7 +364,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 170630,
+      "endMs": 174873
     },
     {
       "id": "ardas_27",
@@ -326,7 +378,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 174873,
+      "endMs": 180156
     },
     {
       "id": "ardas_28",
@@ -338,7 +392,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 180156,
+      "endMs": 182738
     },
     {
       "id": "ardas_29",
@@ -350,7 +406,9 @@
       "source": "aradhaas",
       "ang": null,
       "hindi": "",
-      "hindiTransliteration": ""
+      "hindiTransliteration": "",
+      "startMs": 182738,
+      "endMs": 202242
     }
   ],
   "enrichment": {
