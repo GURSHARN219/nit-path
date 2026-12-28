@@ -1,0 +1,70 @@
+{
+  "categories": [
+    {
+      "id": "gurus",
+      "titleGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਸਾਹਿਬਾਨ",
+      "titleEnglish": "The Sikh Gurus",
+      "description": "The 10 Divine Gurus and Sri Guru Granth Sahib Ji",
+      "assetFolder": "gurus",
+      "itemCount": 11,
+      "iconName": "gurus",
+      "filePath": "bundled\/sikh_atlas\/gurus\/manifest.json",
+      "sha256": "0bfba35375c10acd726344c33222004433958c2b329b34a9e96a59ebfd69e6ed"
+    },
+    {
+      "id": "sahibzade",
+      "titleGurmukhi": "ਚਾਰ ਸਾਹਿਬਜ਼ਾਦੇ",
+      "titleEnglish": "The Four Sahibzade",
+      "description": "The Four Brave Sons of Guru Gobind Singh Ji",
+      "assetFolder": "sahibzade",
+      "itemCount": 4,
+      "iconName": "sahibzade",
+      "filePath": "bundled\/sikh_atlas\/sahibzade\/manifest.json",
+      "sha256": "8185ae028c3d3830343a4ab901971cdb4ce80278bdfccc9876e906e691b47b06"
+    },
+    {
+      "id": "panj_pyare",
+      "titleGurmukhi": "ਪੰਜ ਪਿਆਰੇ",
+      "titleEnglish": "Panj Pyare",
+      "description": "The Five Beloved Ones of the Khalsa",
+      "assetFolder": "panj_pyare",
+      "itemCount": 5,
+      "iconName": "panj_pyare",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/manifest.json",
+      "sha256": "13ec17e1d5c7ed25ac6d7c70e843e6d40e04c19c976bdb12fdf463a9e384ebc5"
+    },
+    {
+      "id": "panj_kakaar",
+      "titleGurmukhi": "ਪੰਜ ਕਕਾਰ",
+      "titleEnglish": "Panj Kakaar",
+      "description": "The Five Ks - Sacred Sikh Articles of Faith",
+      "assetFolder": "panj_kakaar",
+      "itemCount": 5,
+      "iconName": "panj_kakaar",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/manifest.json",
+      "sha256": "f805241936f3696af211efb3437314917e836d85e98b630998615ab20532e0ce"
+    },
+    {
+      "id": "panj_takht",
+      "titleGurmukhi": "ਪੰਜ ਤਖ਼ਤ",
+      "titleEnglish": "Panj Takht",
+      "description": "The Five Sacred Seats of Temporal Authority",
+      "assetFolder": "panj_takht",
+      "itemCount": 5,
+      "iconName": "panj_takht",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/manifest.json",
+      "sha256": "a6fa63cdf5642814909d1d538efc930733cf98de93e74b41f5193f688626f2c8"
+    },
+    {
+      "id": "history",
+      "titleGurmukhi": "ਸਿੱਖ ਇਤਿਹਾਸ",
+      "titleEnglish": "Sikh History",
+      "description": "Key Historical Milestones, Eras and Sacrifices",
+      "assetFolder": "history",
+      "itemCount": 4,
+      "iconName": "history",
+      "filePath": "bundled\/sikh_atlas\/history\/manifest.json",
+      "sha256": "de90b95a9451a9d606e600c890ec14b9b0b7e942fe7d1364ac1656e563560c01"
+    }
+  ]
+}

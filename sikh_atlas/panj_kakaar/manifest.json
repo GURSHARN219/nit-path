@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "kesh",
+      "nameGurmukhi": "ਕੇਸ",
+      "nameEnglish": "Kesh (Unshorn Hair)",
+      "subtitle": "Symbol of Divine Willingness & Holiness",
+      "file": "kesh.json",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/kesh.json",
+      "sha256": "6d2b755a477c77d49626872bf16b4fadc196770ac2b318029d37a27f1999f25a"
+    },
+    {
+      "id": "kangha",
+      "nameGurmukhi": "ਕੰਘਾ",
+      "nameEnglish": "Kangha (Wooden Comb)",
+      "subtitle": "Symbol of Cleanliness & Discipline",
+      "file": "kangha.json",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/kangha.json",
+      "sha256": "a32c10b980d6bbc3f1eb5e942c1eb190feeef38410d0f90c742b21746823f8c2"
+    },
+    {
+      "id": "kara",
+      "nameGurmukhi": "ਕੜਾ",
+      "nameEnglish": "Kara (Iron Bracelet)",
+      "subtitle": "Symbol of Eternal Bond with God & Righteous Action",
+      "file": "kara.json",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/kara.json",
+      "sha256": "4a15b1590641fbfb14c2131b541e00267a1db8a15aeafc44f51ba24d1847652d"
+    },
+    {
+      "id": "kachhera",
+      "nameGurmukhi": "ਕਛਹਿਰਾ",
+      "nameEnglish": "Kachhera (Undergarment)",
+      "subtitle": "Symbol of Self-Control & Chastity",
+      "file": "kachhera.json",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/kachhera.json",
+      "sha256": "a65c0ebbf1a7e8041efdeef3b4997ee34257076d332d31699347d7e3966d4a14"
+    },
+    {
+      "id": "kirpan",
+      "nameGurmukhi": "ਕਿਰਪਾਨ",
+      "nameEnglish": "Kirpan (Sword of Grace)",
+      "subtitle": "Symbol of Dignity, Grace & Protection of Oppressed",
+      "file": "kirpan.json",
+      "filePath": "bundled\/sikh_atlas\/panj_kakaar\/kirpan.json",
+      "sha256": "8ec2772d4c7a137c459f64c7d939e08020a42ac9945232c181cd377e6a53753b"
+    }
+  ]
+}

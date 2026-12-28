@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "sri_akal_takht_sahib",
+      "nameGurmukhi": "ਸ੍ਰੀ ਅਕਾਲ ਤਖ਼ਤ ਸਾਹਿਬ",
+      "nameEnglish": "Sri Akal Takht Sahib",
+      "subtitle": "Supreme Seat of Sikh Temporal Authority (Amritsar)",
+      "file": "sri_akal_takht_sahib.json",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/sri_akal_takht_sahib.json",
+      "sha256": "2b20339e403279dbfedef1c95637c3bb65cd88bb0c6d3afabcd78bf00c32acd4"
+    },
+    {
+      "id": "takht_sri_damdama_sahib",
+      "nameGurmukhi": "ਤਖ਼ਤ ਸ੍ਰੀ ਦਮਦਮਾ ਸਾਹਿਬ",
+      "nameEnglish": "Takht Sri Damdama Sahib",
+      "subtitle": "Guru Ki Kashi (Talwandi Sabo, Bathinda)",
+      "file": "takht_sri_damdama_sahib.json",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/takht_sri_damdama_sahib.json",
+      "sha256": "46215a00b8d4503f8301c97909affc7a41989f4dcc625d6847e9666bad2bd0a0"
+    },
+    {
+      "id": "takht_sri_keshgarh_sahib",
+      "nameGurmukhi": "ਤਖ਼ਤ ਸ੍ਰੀ ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ",
+      "nameEnglish": "Takht Sri Keshgarh Sahib",
+      "subtitle": "Birthplace of the Khalsa (Anandpur Sahib)",
+      "file": "takht_sri_keshgarh_sahib.json",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/takht_sri_keshgarh_sahib.json",
+      "sha256": "21d51e49128d46228fcc1af7e839d7c51c8f440934694360442c6be69b143cc2"
+    },
+    {
+      "id": "takht_sri_patna_sahib",
+      "nameGurmukhi": "ਤਖ਼ਤ ਸ੍ਰੀ ਪਟਨਾ ਸਾਹਿਬ",
+      "nameEnglish": "Takht Sri Patna Sahib",
+      "subtitle": "Birthplace of Guru Gobind Singh Ji (Bihar)",
+      "file": "takht_sri_patna_sahib.json",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/takht_sri_patna_sahib.json",
+      "sha256": "37d30b30aaef9188490bd8ec46ed6cd368d68a80d48ba07712d6d25444833549"
+    },
+    {
+      "id": "takht_sri_hazur_sahib",
+      "nameGurmukhi": "ਤਖ਼ਤ ਸ੍ਰੀ ਹਜ਼ੂਰ ਸਾਹਿਬ",
+      "nameEnglish": "Takht Sri Hazur Sahib",
+      "subtitle": "Place of Eternal Guruship (Nanded, Maharashtra)",
+      "file": "takht_sri_hazur_sahib.json",
+      "filePath": "bundled\/sikh_atlas\/panj_takht\/takht_sri_hazur_sahib.json",
+      "sha256": "0ca9c50e3b4c9342932af0fa963935344af618efc6dd751847c65b54c53121e6"
+    }
+  ]
+}

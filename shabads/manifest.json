@@ -1,0 +1,581 @@
+{
+    "contentVersion":  1,
+    "type":  "shabads",
+    "format":  "json",
+    "indexFile":  "shabads_index.json",
+    "dataDirectory":  "shabads/",
+    "fileCount":  113,
+    "totalSizeBytes":  33216114,
+    "files":  [
+                  {
+                      "file":  "shabads_index.json",
+                      "sha256":  "146c96ef3c75a4a4d07653105a6133fc2e675f699f37a9008682f6c5c0eb54a7",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AAO_HUMAARAI_RAAM_PIAARAE_JEEO.json",
+                      "sha256":  "17fec6e313f44ffbae49a366f8122c1b18515ab38f0b953d18ec162e7fe067d0",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AARTHEE.json",
+                      "sha256":  "4e370ff26ecbd0f99c7fe843cabbb4429e22afd1be7ef007501484bfd1797205",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AASAA_KEE_VAAR.json",
+                      "sha256":  "df3b59e3ed97ed2bac00e677125b5893dd22a032d1df1267614f091de5dfcd9b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AISAA_JOG_KAMAAVOH_JOGEE.json",
+                      "sha256":  "e629dab704eb993f73f5b1483e2330b9b4ea3840d8fbcfd79d6ce148747ace2a",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AISAA_KAAHE_BHOOL_PARAY.json",
+                      "sha256":  "d4e580bdfd393480be4463646c1115b5a755b999c59c17c9a9e43ac146aff701",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AKAL_PURAK.json",
+                      "sha256":  "6942c144fb6fc965fab013f3f0658feb652e2e729e10e9276511efce92ce603d",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AMRIT_BUCHAN_SATHGUR_KEE_BANI.json",
+                      "sha256":  "449c9c8e12c2a3892c49a928420bd49c9c9e4e089e95a2291be846c0d35596c0",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AMRIT_NAM_SADA_NIRMALEEAA.json",
+                      "sha256":  "921f62b2733b658935729441ef57e6366bc5ff9d6c953347a4ce3ee329145115",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/AMRIT_VELAA_SACH_NAAO.json",
+                      "sha256":  "32624d5257062f5208182f0b719a39771bb4f0b88b43a4d7fa96c10b328ebff5",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/ANAND_BHEYAA_VADBHAGEEHO.json",
+                      "sha256":  "e840f41294299cf86e75513b7813dc0a0cc650fc7deb5fe4ddcf3abf99e23cd3",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/ANIK_BHAANTH_KAR_SEVA_KUREEAI.json",
+                      "sha256":  "a913a9ae3b14a84db47f4f72934767ce17d350fe8909476c99e49d472534256e",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/APNE_HAR_PRAB_KE_HOH_GOLE.json",
+                      "sha256":  "8b12835204fff10b5a59d2b30ce0456c007244341a703286fac77b180b959555",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/APNE_SEVAK_KEE_AAPE_RAKE.json",
+                      "sha256":  "a67a9b74e4fcb451f2e992be69a54bd41bcae130ac39f3177fe8bddadbd1bf71",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/ATH_SUNDAR_MANMOHAN_PIARE.json",
+                      "sha256":  "1b360bc62eec2a0247127869233e6765299776cf3a23d52708594be595553f43",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/BAAL_JUANEE_AUR_BIRADH_FON.json",
+                      "sha256":  "2a2b96da37a955208c3db4764094cb293d041bd8ec07f949b87772495ba08f25",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/BHAARE_BOHE_AGHIRTHGHAN.json",
+                      "sha256":  "e9255b9d45c5a1298280c2031ec4bc62c9d701dfcc2a33853a4b1bb3a721ed01",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/BHULAY_AMARDAAS_GUN_TERE.json",
+                      "sha256":  "1caee048306953a989167245a8fc29b63f185bcf0225579f482d7adea6c1f349",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/BIR_RAS.json",
+                      "sha256":  "1845229790c8d777aff25371a05a7e81288d424483eb63a24f805e2befa9a7a7",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/CHARAN_KUMAL_SANG_LAGEE_DOREE.json",
+                      "sha256":  "b0aceb6e166de35a9bd40537b2075088c96e4583f6704e4de34ba3fbb796ed1f",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/CHOJI_MERE_GOVINDA_CHOJI_MERE_PIARIAA.json",
+                      "sha256":  "100f5bbbaaf35b47adec009063d894dcf740d168703ace514e9053dcca85329c",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHAN_DHAN_RAAMDAAS_GUR.json",
+                      "sha256":  "a735451bc53fc0998bce8467dd7194f8f81fd73f00977c7bf26c40bafe4fc809",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHARSAN_DHEKATH_DHOKH_NUSAI.json",
+                      "sha256":  "8ebd7a1e15c6352b77d3d424a5afbee43904728bf3c3ac02033a24b9a79b2141",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHARSHAN_PIASEE_DHINAS_RAATH.json",
+                      "sha256":  "001329fb0021d76e33fa4bccb40e62e6086c750aa831100daf448f9e54da23b5",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHAYAA_JANEE_JEE_KEE.json",
+                      "sha256":  "8e888173b1388e6e2bdb38377e0aa1362421a3d3231eb5dbf1e8f49b35d01fa0",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHERO_DEK_TUMARE_RANGA.json",
+                      "sha256":  "2c7b97a901da59243672f9dda1ff7f6d73a7cb95de28f4fecda873b9eddeced8",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/DHOE_KAR_JOR_KARO_ARDAAS.json",
+                      "sha256":  "8c7cf51bc650dc4cc3ca218493903220844d56b35cfd926f7d63d038373f8a1b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/EAK_ANEK_BEAPAK_POORAK.json",
+                      "sha256":  "b00935b521a2604ee2685c0d44115645b3f1f3c4ed0b63df52976d0f40ef9540",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/EH_NEECH_KARAM_HAR_MERAY.json",
+                      "sha256":  "09c7c960b6687699c98b655357a6591d3c26b3001e6922991660d6561764bc7c",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/ETHEE_MAAR_PAYEE_KURLAANAY.json",
+                      "sha256":  "e645c4eaecaeaca5bf1f7f846f6b523af09ff44eeb75f1dcf57c4d00c5725b21",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GIAN_DIAN_SIMRAN_JUGATH.json",
+                      "sha256":  "5e5223d21edd28d9fc09932bab49d8d893948d3a9741d55d4a130c816fb463e5",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GUR_ARJAN_PARTHAKH_HAR.json",
+                      "sha256":  "3d092db7edea89a699860ae40c759f85f88c2beccb2f25c646a8d88bec1a3ad1",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GUR_BIN_GHOR_ANDAR.json",
+                      "sha256":  "d5a825ae1b7e9e79e480e49362256f9fee224fe135aa8953108c91f8c10ce35a",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GUR_SIKHAA_KEE_HAR_DHOOR_DHE.json",
+                      "sha256":  "643100e90c8b467713641c278d0cfa5e91fb789060776db30239dcf9bff8b47c",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GURMATH_RIDHE_GUREEBEE_AAVE.json",
+                      "sha256":  "f4b1c5a8661afece93d3acdef46e30ef81a8e470e1d24adc7e359da5139b9f9f",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GURMATH_VIRLAA_BOOJHE_KOE.json",
+                      "sha256":  "b64879a1ccfc9313fdc10072034fb8d84ef0e40be5a22343d5b1043487dd50bd",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GURSIKH_BAREEK_HEH.json",
+                      "sha256":  "8b8f868ed315b2a8f4109144cc23817a42970ba5df9e400853b01f416697ba0c",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GURSIKH_HAR_BOLO_MERE_BHAI.json",
+                      "sha256":  "27e94dc2b90832ba85cacbba556c18d3f76bbef6aa9f293ec23e4608d98424c8",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/GURSIKH_JANAM_SAVAAR_DARGEH_CHALIAA.json",
+                      "sha256":  "62b3a340434fcb870552214a0a6450636487256179d6dcab981cde14bd50610e",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAI_KOOO_AISO_HUMURAA_MEETH.json",
+                      "sha256":  "d86a6edb48dfdbdcb88636749fc688f78ceabc2bffd299aa31c6d7b187936bf3",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAN_DHAN_SUCHI_RAAS_HE.json",
+                      "sha256":  "f462a8a70d3c60e0f50c4facc97d25fb1592449ca7ce089878471c5327cdae06",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_GOBIND_GURU_GUR_BHAYAA.json",
+                      "sha256":  "e7abafb224df720edaa88f5d05bfa110121adcef9285f3ee634b424a6f4cd622",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_HAR_NAM_DHIAAEEAI_MEREE_JINDHARREEAI.json",
+                      "sha256":  "aafbb72c28049cfb44f16bf38fe84b2c04544392fd81c50f25d6dc2b4b691876",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_JUG_JUG_BHAGATH_UPAAYAA.json",
+                      "sha256":  "cbf1aec5a67942643793b39d828703538cbb23ca766898fdce8aa6f79eb6715f",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_KA_SIMRAN_JO_KURE.json",
+                      "sha256":  "3b70ef6d68d6eca1000168322424c07d8e12f537489c0d7418c0c325c6242775",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_KE_NAAM_BINAA_DUKH_PAVE.json",
+                      "sha256":  "1fbdf43865b859842e623e1452e400a480532e869f00a022916e22fd8f19440b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_KEE_POOJAA_DULANB_HE_SANTHO.json",
+                      "sha256":  "2315508035a75c69ce527ae6b6c35bca614141e09e216c2a95ecf67fe2fc65d2",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_NAM_HAR_RANG_HE.json",
+                      "sha256":  "e8c67b33e1b6d0f61ad1631be4b6a3a1173da980b009edcd77cb2872b0c7203c",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_NAMA_DEO_GUR_PARUPKARI.json",
+                      "sha256":  "ca4a75fbe38f7aaaef251ed5ca9d7fb04feef054ffe060d6891fa29a331ce92d",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_NAMEE_TUL_NA_PUJEE.json",
+                      "sha256":  "82a6eba19145c7c4bde43609c3fc9c2a0a425f2ecf0a8a52e29739520f265875",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_RAS_PEEVO_BHAAEE.json",
+                      "sha256":  "b9dad5207c744786e4013f7f8f7b09406f80b9d4000a1560eb60fb31bc58de81",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HAR_TUM_VAD_VADE_VADE_VAD_UCHE.json",
+                      "sha256":  "1189a32dc3d35bd2e55e9b73251ff00587964e676290552f8bfb264fc6f622eb",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HOR_BEANTH_SHABAD.json",
+                      "sha256":  "4d1ed7b5b781479921502d603e00de2fcd36fa87af7620c2daf8d72db5285b8b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/HUM_ESE_TU_ESA.json",
+                      "sha256":  "be708028fa130332a50640022312b82beb783a215b6ca5883221d1d11b8808d0",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/IS_DEHEE_ANDHAR_PANCH_CHOR_VASEH.json",
+                      "sha256":  "6f2ae289f523da06b409027403346b24117307f5f367cb620ad1ba4a2d51200b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/IS_MANN_KO_KOEE_KHOJUHU_BHAAEE.json",
+                      "sha256":  "e2019a9be6b956ae1076c6a425be436d58c7776d7e549c0915fb3afec789987d",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/JAACHAK_MUNGE_NITH_NAM.json",
+                      "sha256":  "fc4bdd6d3a7fc3630f81140be694f32fdbb9893126073eb4267523553a2fae0a",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/JANAM_MARAN_NIVAAR_LEHO.json",
+                      "sha256":  "642220a4a6def1cb4efd98b51e6b1c172d4d7597707ee5c0c9b9159f0940d271",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/JAP_MAN_SATNAM_SUDHA_SATNAM.json",
+                      "sha256":  "232015e12fdfeb9dc5ae7bc9e70f8462f16241c01f902ad5e7c2bd41427c8974",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/JIO_JAANO_THIO_RAAKH.json",
+                      "sha256":  "45d76a51aca8f675b88edd912af070cb69428be650b7030ac30bbcc816979a55",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/JO_AAYAA_SO_CHALSEE.json",
+                      "sha256":  "5f966e7bda9180714120d910f80762b9f807368e48e1c6ae1f018be6703bd660",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KAARAJ_SAGAL_SAVAARAY.json",
+                      "sha256":  "69b22de59c10bd7c8494675542e03e6d015709e9eba427521582a7168c234c74",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KAL_TARAN_GUR_NANAK_AAYAA.json",
+                      "sha256":  "9aa216baebda5eefebb60c3de5bcd7885785e1472005e8e7ad6509ebdc44721d",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KARNEE_BAAJO_BEHSATH_NA_HOE.json",
+                      "sha256":  "58f6a757e9d5b430869ebc47359148f1ba741b28cf831bf82bf57d60cd5d3486",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KEERTAN_HOAA_RAYN_SABHAAEE.json",
+                      "sha256":  "a69198a64a44ddb4ed4d6ec9d2c565ba8d3622f66a29b8cbb926d25c73dd6445",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KEERTAN_NIRMOLAK_HEERA.json",
+                      "sha256":  "43f2f165695948c5a5c19c9aa79313d0e565b3547fff72cb4077c0f182415fbc",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/KHALSA.json",
+                      "sha256":  "a8ff4bf4c70f9a0f8e617b2ef686fc7f2f59493ea519066f30ece277ceef63a8",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/LEHNE_DHURUNE_SHATH_SER.json",
+                      "sha256":  "9590ef751c52cce90f26a503c365e885ad5c1608690c131d501b54dfd5b2c6c7",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/LUKI_NA_JAEY_NANAK_LELA.json",
+                      "sha256":  "ee5c93660d30d6b17ffc0b49d3b3c4b415c3e9335941ddfd9420f1ae9285cc6b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MAAHAA_RUTHEE_AAVEH_VAAR_VAAR.json",
+                      "sha256":  "e3527e5d629442097f3bacc7b14da8a7fa5c48529834d926ab3ec57fb79eb915",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MAANAS_JANAM_DULANBH_HAI.json",
+                      "sha256":  "fc391092eda213c47eabd8aaa3ff7735dbfc8387ac37f76f129cd9e42c1e4500",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MAANAS_OUTHAR_DHAAR_DARS_DEKHAE_HE.json",
+                      "sha256":  "a71adb3368722b0186404129e67a11c3257e9938834bbc1ac5fdf95df432fdf9",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MANMUKH_MOOLOH_BHULIAAH.json",
+                      "sha256":  "364a9924c410775ee2782bf74646816c86336fad151bf3c8db3f0fd50cd85a5f",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MAYAA_HOEE_NAAGNEE.json",
+                      "sha256":  "f07170d0ff9343ae945131e8646eabc34af0dcb659110dd86ee809d9aa1f70eb",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MERE_MAN_BAIRAAG_BHEA_JEO.json",
+                      "sha256":  "f50590170beecdd78b8056d94e13acc9e1b118cbfa5cce3b179f53239152c16b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MIL_MIL_SUKHEE_HAR_KUTHAA_SUNEEYA.json",
+                      "sha256":  "3a132d0ec7347db0af84fa32b52d399ff0a98f60271f233a51f5f26b0c006085",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MOH_KAALE_MEENA.json",
+                      "sha256":  "1477472046ecb47f30b1936c9ee4d6f049cae30bf2d81c8b49be66f747ab0791",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MOH_KAALE_THIN_NINDHAKAA.json",
+                      "sha256":  "ff72861d1dc145360653aa5648fc286261830493a7fb572ccaa20d397572d560",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/MUNDHAE_PIR_BIN_KIAA_SEEGAR.json",
+                      "sha256":  "bf7142d58b937f05e76027a9483502f9d617f29f03259071f75b6373ee6f84ba",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/NAM_SIMRAN.json",
+                      "sha256":  "34d91aff79259970e69420892620d4efb05bcf152bfc108d73d482cdf25a3aaa",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/NIGURE_KAA_HAI_NAAO_BURAA.json",
+                      "sha256":  "7c1efa130a2afd16c819bb8b0d9c42568d3de7be3bdb9c2598704240b8d83300",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/NITH_UTH_GAAVOH.json",
+                      "sha256":  "db1fd04101cff5c4628a3d43a7832173d27dc8f0301462c2b51a4d8204e67cdf",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/OOTUTH_BEHTUTH_SOVATH_NAAM.json",
+                      "sha256":  "6a8c98f1b8141fbcf0e49e64ab22854b8061980a840c75695f211af607491f73",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/PRATHPALE_NITH_SAAR_SAMAALE.json",
+                      "sha256":  "f790a4ec77ec8f455f64a3cd2b184757008121ab1a493b41c332edca5680bb8b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/PRIA_KEE_PREET_PIAREE.json",
+                      "sha256":  "d3d0e6258f4462d8c15a7ea376575595194f9bd3235293a87f5fba4db866ac44",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/RE_MAN_VATAR_BEJAN_NAO.json",
+                      "sha256":  "e456c0bbfee0dafb3a8cca3ddad4900c02cfe7f112d069084411e9881c028f28",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/REHNEE_REHAI_SOEE_SIKH_MERAA.json",
+                      "sha256":  "13b70e99ca49fcba856907fce05977f87160d988a55102f9352173244414ccc4",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/ROOP_NA_RAEKH_NA_RANG_KICH.json",
+                      "sha256":  "2c2a32d72cce743b62232df5498157e832619e4f98461c8aba1478b7eb5a3777",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SAAKATH_SANG_NA_KEEJEEAI.json",
+                      "sha256":  "0bbe7b1ce2dadcae084b474f7ae9715a2bc9c8a6fc86ecbb49fb3de5f7d76374",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SAAVAN_AAYAA_HE_SAKHEE.json",
+                      "sha256":  "20bf6db98078baada283268451e453f702ed122747c348c0078fc859750caab8",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SABHEY_RUTHEE_CHUNGHEEAA.json",
+                      "sha256":  "15c6590349d9bff50305c45a2321918e984135a8f46d085b944986fd2c064ce7",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SANTHAN_KEE_MEHMAA_KAVAN_VAKHAANO.json",
+                      "sha256":  "8bb705c60cea2e14a774c6f8daa1324a3d4764547e28107fa25eaac7b1fb291d",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SARAB_ROG_KAA_OUKHUDH_NAAM.json",
+                      "sha256":  "88740c65009fd5e854e97a2c2298263c249c5238caca216591dac9187dc64731",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SATGUR_GUNI_NIDHAAN_HEH.json",
+                      "sha256":  "eb0aa095659a1b5b3d58ab6257704bfbf34c8593a986fb946889bf462225be14",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SATGURU.json",
+                      "sha256":  "b205e01dc25af26da751fd60e960433f6858addeafdf9c6ff37d07f094766c8a",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SATSANGATH_UTHAM_SATGUR_KEREE.json",
+                      "sha256":  "59baaeb42a09df04b69550bc772b92b512f6b6e2c0c219773ee31eaa24fe8d86",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SE_GURSIKH_DHAN_DHAN_HAI.json",
+                      "sha256":  "0d72b391da9843e9d1c5a307fd16772343f7a94b45ba14c8b338c48b8f7b5120",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SEHAJ_KEE_AKATH_KUTHA_HEH_NERAREE.json",
+                      "sha256":  "dd8a1723d23d8e977f5c76eee54c670cdf999db163c427044c5390b461f7f0f6",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SHAHI_SHAHANSHAH_GUR_GOBIND_SINGH.json",
+                      "sha256":  "e1152e427c22a0e28fbf7226640e4d6620f8dbc393b498babbded6a73961ca18",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SIMRO_SRI_HAR_RAI.json",
+                      "sha256":  "da94b0912e135a7e0da77836b5af6544263826dc78403679b403d2cd724d0bc8",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SRI_HAR_KISHAN_DHIAAEEAY.json",
+                      "sha256":  "def4935b50bca07a9eaf6e6095ccac3503d63c870baf50bdf4d9d58fea7f3ce9",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SUBE_KANTHAI_RUTHEEAA_MEH_DUHAGUN_KETH.json",
+                      "sha256":  "fdac5dad484e978dcd51f9fba9b01f0bdbee6d00f23c76388d3ca9af24552297",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SUKH_NAHE_RE_HAR_BHAGAT_BINAA.json",
+                      "sha256":  "6339b142e46fb6bf2924d5b0ba7cefd3f6cb639fb16692d2fb919ab41e78fe2a",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SUN_BAAVARE_THOO_KAAEE_DEKH_BHULAANA.json",
+                      "sha256":  "9e1f571ec587ddd8addeb0e650d572b37ede65d54d02844bfa832157ab04303b",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/SUTHREE_SO_SHO_DIT.json",
+                      "sha256":  "3433e36d0c67d23505bb53b176dbe30331151160401ba710948029ac0800bd58",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/TADEE_KARAY_PUKAAR.json",
+                      "sha256":  "ce936ece0b874051296a1b822a272b59356b5a8138614ebd994bc57a94d85b57",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/TEGH_BAHADHUR_SIMARIAY.json",
+                      "sha256":  "88b15c3b4cb1a88b60d773ab62bae99b6332dc6c40c70fa858a33100603f2b97",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/TERE_KUVAN_KUVAN_GUN_KEH_KEH_GAVA.json",
+                      "sha256":  "d990f814000fd163e59d4abdba34e287d7ca5587de739e332ee7ba7dcdc61521",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/THAEREE_AUT_POORAN_GOPALAA.json",
+                      "sha256":  "6e1fd4d44006405416822dfa849a1d2a44a9988531efcce92da60a9a2dc547b4",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/THERAA_KEEAA_MEETAA_LAAGAI.json",
+                      "sha256":  "d7bb027697020b0c5e3dd3d0752ee3db4a8b8246f4dc74595760224f74fd6337",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/THOO_MERAA_PITHAA_THOO_HEH_MERAA_MAATHAA.json",
+                      "sha256":  "eae23e19214f007ef84792e1e295035e3146647866191864edb981d2c2199b68",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/THUMREE_KIRPA_TE_JUPEAA_NAO.json",
+                      "sha256":  "43749ec22a4c59879fe9d0a17c493443d6aec154d96a96e579063ace71659a3e",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/UPMA_JATH_NA_KEHEY_MERE_PRAB_KEE.json",
+                      "sha256":  "f9a91616d3ca81f7c7bf21ae008eafd3a554f9862d587c03bdf0d85e1c023cbf",
+                      "verified":  true
+                  },
+                  {
+                      "file":  "shabads/VAHEGURU_GURMANTAR_HAI.json",
+                      "sha256":  "5415b731e913300de86dcc5f33224b28101b96a3ac2295a4eb3a5e3722f89887",
+                      "verified":  true
+                  }
+              ]
+}

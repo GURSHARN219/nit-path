@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "baba_ajit_singh_ji",
+      "nameGurmukhi": "ਬਾਬਾ ਅਜੀਤ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Baba Ajit Singh Ji",
+      "subtitle": "Eldest Sahibzada (1687–1704)",
+      "file": "baba_ajit_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/sahibzade\/baba_ajit_singh_ji.json",
+      "sha256": "fc6760b32f9833f7cf2d1cb17dca5d0b5531a324fe268fe39d65fba55b86a2ae"
+    },
+    {
+      "id": "baba_jujhar_singh_ji",
+      "nameGurmukhi": "ਬਾਬਾ ਜੁਝਾਰ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Baba Jujhar Singh Ji",
+      "subtitle": "Second Sahibzada (1691–1704)",
+      "file": "baba_jujhar_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/sahibzade\/baba_jujhar_singh_ji.json",
+      "sha256": "692a57a9e29d3da7fcd9cfaf356fe9e063bca4d6338fc63cf7e0cb3dafa8e4b0"
+    },
+    {
+      "id": "baba_zorawar_singh_ji",
+      "nameGurmukhi": "ਬਾਬਾ ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Baba Zorawar Singh Ji",
+      "subtitle": "Third Sahibzada (1696–1704)",
+      "file": "baba_zorawar_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/sahibzade\/baba_zorawar_singh_ji.json",
+      "sha256": "2f6ce2be60b9d5c33c53dee6d565d9e4ee753f0d89c00fa161985b89c311a52a"
+    },
+    {
+      "id": "baba_fateh_singh_ji",
+      "nameGurmukhi": "ਬਾਬਾ ਫ਼ਤੇਹ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Baba Fateh Singh Ji",
+      "subtitle": "Youngest Sahibzada (1699–1704)",
+      "file": "baba_fateh_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/sahibzade\/baba_fateh_singh_ji.json",
+      "sha256": "66ad0805b18b036b8ae616f57695f682b09d5723d4c1b71c8169ad537baf631f"
+    }
+  ]
+}

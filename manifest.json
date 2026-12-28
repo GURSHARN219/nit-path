@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "catalogVersion": 3,
+  "catalogVersion": 4,
   "storageModel": "hybrid",
   "banis": [
     {
@@ -15,31 +15,43 @@
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/AKAL_USTAT.json",
-      "audioPath": "bundled/bani_audio/opus/akal_ustat.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 13109,
       "sizeBytes": 478179,
       "sha256": "78fbc4910f8faf9faab2b6c42371e41dcd4a1776087127443b3902fde02b5795",
-      "url": "github://GURSHARN219/nit-path/main/banis/AKAL_USTAT.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/AKAL_USTAT.json",
+      "remoteAudioPath": "bani_audio/opus/akal_ustat.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 32920143,
+      "audioSha256": "580d02f9919121fdd997a67a50b3c73ed8ab48f6dd04f06b1cfb34f5c7163a56",
+      "audioContentVersion": 1
     },
     {
       "id": "ANAND_SAHIB",
       "titleEnglish": "Anand Sahib",
       "titleGurmukhi": "ਅਨੰਦੁ ਸਾਹਿਬ",
       "contentType": "BANI",
-      "schedules": ["MORNING_NITNEM"],
+      "schedules": [
+        "MORNING_NITNEM"
+      ],
       "estimatedMinutes": 10,
       "description": "The Song of Bliss composed in Raag Ramkali by Sri Guru Amar Das Ji.",
       "headerSubtitle": "ਰਾਮਕਲੀ ਮਹਲਾ ੩ ਅਨੰਦੁ ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 917-922)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/ANAND_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/anandsahib.opus",
+      "audioPath": null,
       "contentVersion": 4,
       "lineCount": 2537,
       "sizeBytes": 243757,
       "sha256": "f7845fa79a9acf8f4fb5ff9a9d1ced291e4a5522ef32c4e03cdd5fab337f0de1",
-      "url": "github://GURSHARN219/nit-path/main/banis/ANAND_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/ANAND_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/anandsahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 5789435,
+      "audioSha256": "66f802ba465e91dca59960f9eba727971dd3412f1fe4aa841c7dc28e03c549eb",
+      "audioContentVersion": 1
     },
     {
       "id": "ARDAS",
@@ -53,12 +65,17 @@
       "sourceGranth": "Sikh Rehat Maryada",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/ARDAS.json",
-      "audioPath": "bundled/bani_audio/opus/ardas.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 365,
       "sizeBytes": 16373,
       "sha256": "8092d97f113bfabc9aa26d1d97edace21b0e44447cebfa31eb030514ad47229f",
-      "url": "github://GURSHARN219/nit-path/main/banis/ARDAS.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/ARDAS.json",
+      "remoteAudioPath": "bani_audio/opus/ardas.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 1185292,
+      "audioSha256": "152043d20fe83b8993dc01336e6ead767a06f3d0c115c21db71be3d10e6b7396",
+      "audioContentVersion": 1
     },
     {
       "id": "ASA_KI_VAAR",
@@ -72,12 +89,17 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/ASA_KI_VAAR.json",
-      "audioPath": "bundled/bani_audio/opus/asa_di_vaar.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 9113,
       "sizeBytes": 312479,
       "sha256": "3e3369b0164ae9cb772c9c8a6950303c64d107afe20ee4d3026e89bc090530ae",
-      "url": "github://GURSHARN219/nit-path/main/banis/ASA_KI_VAAR.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/ASA_KI_VAAR.json",
+      "remoteAudioPath": "bani_audio/opus/asa_di_vaar.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 15382690,
+      "audioSha256": "c0bba0267863243a2b221dfa8f3f812e2006138b8f6fcc86f421944233daf317",
+      "audioContentVersion": 1
     },
     {
       "id": "CHANDI_DI_VAAR",
@@ -91,31 +113,43 @@
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/CHANDI_DI_VAAR.json",
-      "audioPath": "bundled/bani_audio/opus/chandi_di_vaar.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 4301,
       "sizeBytes": 152552,
       "sha256": "1bd18d87cd96012323f273eedeb77f62ccb6d77568cf5ee44592654e55e47cc6",
-      "url": "github://GURSHARN219/nit-path/main/banis/CHANDI_DI_VAAR.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/CHANDI_DI_VAAR.json",
+      "remoteAudioPath": "bani_audio/opus/chandi_di_vaar.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 7982935,
+      "audioSha256": "4df3b028664c2aafdc67d8653db99a7007fa6ebedc722cc59717954a4a27a868",
+      "audioContentVersion": 1
     },
     {
       "id": "CHAUPAI_SAHIB",
       "titleEnglish": "Chaupai Sahib",
       "titleGurmukhi": "ਚੌਪਈ ਸਾਹਿਬ",
       "contentType": "BANI",
-      "schedules": ["MORNING_NITNEM"],
+      "schedules": [
+        "MORNING_NITNEM"
+      ],
       "estimatedMinutes": 5,
       "description": "A powerful prayer for divine protection and inner spiritual strength by Guru Gobind Singh Ji.",
       "headerSubtitle": "ਕਬ੍ਯੋਬਾਚ ਬੇਨਤੀ ॥ ਚੌਪਈ ॥ ਪਾਤਿਸਾਹੀ ੧੦ ॥",
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/CHAUPAI_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/chaupaisahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 1589,
       "sizeBytes": 79267,
       "sha256": "74abd5f3f5b7bf49d4a135cbb95ea209a70808fbd4e4ad332cff3cfb3f4dc8df",
-      "url": "github://GURSHARN219/nit-path/main/banis/CHAUPAI_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/CHAUPAI_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/chaupaisahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 3667174,
+      "audioSha256": "8e8766e48f861b621f7e148ca65395a2f692a29ea702ac3e177e28f5a1cb8e52",
+      "audioContentVersion": 1
     },
     {
       "id": "CHAUPAI_SAHIB_Budha_Dal",
@@ -129,12 +163,17 @@
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/CHAUPAI_SAHIB_Budha_Dal.json",
-      "audioPath": "bundled/bani_audio/opus/chaupaisahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 2093,
       "sizeBytes": 69847,
       "sha256": "61754e0173fb20bf3e66b998678991ed605536eea7f1eedec450ee228e49b1ec",
-      "url": "github://GURSHARN219/nit-path/main/banis/CHAUPAI_SAHIB_Budha_Dal.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/CHAUPAI_SAHIB_Budha_Dal.json",
+      "remoteAudioPath": "bani_audio/opus/chaupaisahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 3667174,
+      "audioSha256": "8e8766e48f861b621f7e148ca65395a2f692a29ea702ac3e177e28f5a1cb8e52",
+      "audioContentVersion": 1
     },
     {
       "id": "DUKH_BHANJANI_SAHIB",
@@ -148,69 +187,95 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 218)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/DUKH_BHANJANI_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/dukh_bhanjani_sahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 3617,
       "sizeBytes": 130511,
       "sha256": "d19f1aeeaaa41c18cf55ecd982d4ca047626d43d454facd8a5b54800dc40d63e",
-      "url": "github://GURSHARN219/nit-path/main/banis/DUKH_BHANJANI_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/DUKH_BHANJANI_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/dukh_bhanjani_sahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 24172172,
+      "audioSha256": "b12b720db6701387c9a94d3a144589e61fcb32e9cbccac851dc27125c5613677",
+      "audioContentVersion": 1
     },
     {
       "id": "JAAP_SAHIB",
       "titleEnglish": "Jaap Sahib",
       "titleGurmukhi": "ਜਾਪੁ ਸਾਹਿਬ",
       "contentType": "BANI",
-      "schedules": ["MORNING_NITNEM"],
+      "schedules": [
+        "MORNING_NITNEM"
+      ],
       "estimatedMinutes": 25,
       "description": "A stirring devotional hymn praising the Infinite Lord by Sri Guru Gobind Singh Ji, from Sri Dasam Granth.",
       "headerSubtitle": "ੴ ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ ॥ ਸ੍ਰੀ ਮੁਖਵਾਕ ਪਾਤਿਸਾਹੀ ੧੦ ॥",
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/JAAP_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/jaapsahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 9713,
       "sizeBytes": 286262,
       "sha256": "14f592d72294897b11e9d132a80c4d79dbbda37c19f4f8cc250f5d7d69f4adbc",
-      "url": "github://GURSHARN219/nit-path/main/banis/JAAP_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/JAAP_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/jaapsahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 6219788,
+      "audioSha256": "154e8d547aaeea53db0c897e911b0570962e43fd91512f71168c6bcee5c7afdc",
+      "audioContentVersion": 1
     },
     {
       "id": "JAPJI_SAHIB",
       "titleEnglish": "Japji Sahib",
       "titleGurmukhi": "ਜਪੁਜੀ ਸਾਹਿਬ",
       "contentType": "BANI",
-      "schedules": ["MORNING_NITNEM"],
+      "schedules": [
+        "MORNING_NITNEM"
+      ],
       "estimatedMinutes": 20,
       "description": "The foundational composition by Sri Guru Nanak Dev Ji at the opening of Sri Guru Granth Sahib Ji.",
       "headerSubtitle": "ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 1-8)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/JAPJI_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/japjisahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 4637,
       "sizeBytes": 362327,
       "sha256": "c013dee294b0a2f9a4dc0cc428d985b004f970f70bc99c8955dc8791723a411f",
-      "url": "github://GURSHARN219/nit-path/main/banis/JAPJI_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/JAPJI_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/japjisahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 7384774,
+      "audioSha256": "f6a0ea3fbfaaf5fe0ecf25edc1346de4cd993030c45140b839818c347bb6ed5e",
+      "audioContentVersion": 1
     },
     {
       "id": "KIRTAN_SOHILA",
       "titleEnglish": "Kirtan Sohila",
       "titleGurmukhi": "ਕੀਰਤਨ ਸੋਹਿਲਾ",
       "contentType": "BANI",
-      "schedules": ["NIGHT_PATH"],
+      "schedules": [
+        "NIGHT_PATH"
+      ],
       "estimatedMinutes": 5,
       "description": "The sacred bedtime prayer composed by Guru Nanak, Guru Ram Das, and Guru Arjan Dev Ji, instilling absolute peace and protection before sleep.",
       "headerSubtitle": "ਸੋਹਿਲਾ ਰਾਗੁ ਗਉੜੀ ਦੀਪਕੀ ਮਹਲਾ ੧ ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 12-13)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/KIRTAN_SOHILA.json",
-      "audioPath": "bundled/bani_audio/opus/kirtan_sohilla.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 1757,
       "sizeBytes": 96132,
       "sha256": "ea69680108a7a524e7896c46c1b9bb4b4ca0b72c2cb6a9f73033c78c7a7497ac",
-      "url": "github://GURSHARN219/nit-path/main/banis/KIRTAN_SOHILA.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/KIRTAN_SOHILA.json",
+      "remoteAudioPath": "bani_audio/opus/kirtan_sohilla.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 1947182,
+      "audioSha256": "26d77c1d3fb2a3d84aa250507bd899ee9310b191ee7591fb9fbcd08b77c7b635",
+      "audioContentVersion": 1
     },
     {
       "id": "RAAG_MALA",
@@ -224,31 +289,43 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/RAAG_MALA.json",
-      "audioPath": "bundled/bani_audio/opus/raag_mala.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 761,
       "sizeBytes": 38033,
       "sha256": "d09b5a4535da7a1c5b05bd3a06e75f0234cfe490818c6016f672fe9b9cefcaa8",
-      "url": "github://GURSHARN219/nit-path/main/banis/RAAG_MALA.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/RAAG_MALA.json",
+      "remoteAudioPath": "bani_audio/opus/raag_mala.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 1906517,
+      "audioSha256": "454c6ff1624df4d5963ad197e2d2889438f19f07c3c800bd252dd9f3f8315486",
+      "audioContentVersion": 1
     },
     {
       "id": "REHRAS_SAHIB",
       "titleEnglish": "Rehras Sahib",
       "titleGurmukhi": "ਰਹਿਰਾਸ ਸਾਹਿਬ",
       "contentType": "BANI",
-      "schedules": ["EVENING_PATH"],
+      "schedules": [
+        "EVENING_PATH"
+      ],
       "estimatedMinutes": 15,
       "description": "The daily evening prayer recited at sunset to thank the Creator and find serenity after the day's labor.",
       "headerSubtitle": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥ ਸੋ ਦਰੁ ਰਾਗੁ ਆਸਾ ਮਹਲਾ ੧ ॥",
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 8-12)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/REHRAS_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/rehras_sahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 6341,
       "sizeBytes": 307332,
       "sha256": "7b8da02986721516c664009d19c40807b72db168f316c073b73065f74e646cb2",
-      "url": "github://GURSHARN219/nit-path/main/banis/REHRAS_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/REHRAS_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/rehras_sahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 7643755,
+      "audioSha256": "656863ad1382dc7e2f7653030ca4985a755dc092aab40189beed809edfad088b",
+      "audioContentVersion": 1
     },
     {
       "id": "SALOK_MAHALLA_9",
@@ -262,12 +339,17 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/SALOK_MAHALLA_9.json",
-      "audioPath": "bundled/bani_audio/opus/salok_mahalla_9.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 1421,
       "sizeBytes": 125699,
       "sha256": "129cdad9a8a96d3489a582fb6793c7bc8b70fee430e0f51ddebb368ea17d8ffb",
-      "url": "github://GURSHARN219/nit-path/main/banis/SALOK_MAHALLA_9.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/SALOK_MAHALLA_9.json",
+      "remoteAudioPath": "bani_audio/opus/salok_mahalla_9.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 8354512,
+      "audioSha256": "f0b02aba1c827af23ff2d06fe133337dc245496d7c0ecdec5e8b7fb093c3d2b1",
+      "audioContentVersion": 1
     },
     {
       "id": "SHABAD_HAZARE",
@@ -281,12 +363,17 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/SHABAD_HAZARE.json",
-      "audioPath": "bundled/bani_audio/opus/shabad_hazare.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 1265,
       "sizeBytes": 47105,
       "sha256": "c80db07f90e70291cc1c98ad5cb75a3752770f2de1de8dc3c20761f0d76d01d9",
-      "url": "github://GURSHARN219/nit-path/main/banis/SHABAD_HAZARE.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/SHABAD_HAZARE.json",
+      "remoteAudioPath": "bani_audio/opus/shabad_hazare.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 4438182,
+      "audioSha256": "df204b78a2d863fa992153a6a71d388e958865091eee7c018511cc3e061a68e5",
+      "audioContentVersion": 1
     },
     {
       "id": "SHASTAR_NAAM_MALA_DASAM",
@@ -300,12 +387,17 @@
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/SHASTAR_NAAM_MALA_DASAM.json",
-      "audioPath": "bundled/bani_audio/opus/shastar_naam_mala.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 749,
       "sizeBytes": 27622,
       "sha256": "77fad181b1e97ce3666065bb39775df5a8c2a60a3332e82550832f7a8ad5ef93",
-      "url": "github://GURSHARN219/nit-path/main/banis/SHASTAR_NAAM_MALA_DASAM.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/SHASTAR_NAAM_MALA_DASAM.json",
+      "remoteAudioPath": "bani_audio/opus/shastar_naam_mala.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 2022670,
+      "audioSha256": "344555de5579bd2594bcc46fbe291b00d88e916523de331b5caaccf268407492",
+      "audioContentVersion": 1
     },
     {
       "id": "SIDH_GOSHT",
@@ -319,12 +411,17 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/SIDH_GOSHT.json",
-      "audioPath": "bundled/bani_audio/opus/sidh_gosht.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 4877,
       "sizeBytes": 411879,
       "sha256": "b141c6d35abe9ec24b2441d7a600a0766c260e222e03057fb0134b44c99c424f",
-      "url": "github://GURSHARN219/nit-path/main/banis/SIDH_GOSHT.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/SIDH_GOSHT.json",
+      "remoteAudioPath": "bani_audio/opus/sidh_gosht.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 9766544,
+      "audioSha256": "1ea38aeb1e3ff195722f872b9b3914c561e65ebcbf3d17672072f7b86652d99c",
+      "audioContentVersion": 1
     },
     {
       "id": "SUKHMANI_SAHIB",
@@ -338,31 +435,43 @@
       "sourceGranth": "Sri Guru Granth Sahib Ji (Ang 262-296)",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/SUKHMANI_SAHIB.json",
-      "audioPath": "bundled/bani_audio/opus/sukhmani_sahib.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 24233,
       "sizeBytes": 1545893,
       "sha256": "02fc7eb539f3e6de7189d7bdf494c74385a5e2a5c7d61fb01cfc8529c3ec86a9",
-      "url": "github://GURSHARN219/nit-path/main/banis/SUKHMANI_SAHIB.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/SUKHMANI_SAHIB.json",
+      "remoteAudioPath": "bani_audio/opus/sukhmani_sahib.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 26576600,
+      "audioSha256": "b445d826f03602de4e0a5baa81dc6e775f0ef0a51874d3ecd3a1df6d24b32044",
+      "audioContentVersion": 1
     },
     {
       "id": "TAV_PRASAD_SAVAIYE",
       "titleEnglish": "Tav-Prasad Savaiye",
       "titleGurmukhi": "ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਸਵਯੇ",
       "contentType": "BANI",
-      "schedules": ["MORNING_NITNEM"],
+      "schedules": [
+        "MORNING_NITNEM"
+      ],
       "estimatedMinutes": 5,
       "description": "Ten poetic verses composed by Guru Gobind Singh Ji emphasizing genuine love and devotion over hollow rituals.",
       "headerSubtitle": "ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥ ਸਵਈਏ ॥ ਪਾਤਿਸਾਹੀ ੧੦ ॥",
       "sourceGranth": "Sri Dasam Granth Sahib",
       "storage": "standalone_json",
       "assetPath": "bundled/banis/TAV_PRASAD_SAVAIYE.json",
-      "audioPath": "bundled/bani_audio/opus/tavprasadsavaiye.opus",
+      "audioPath": null,
       "contentVersion": 3,
       "lineCount": 533,
       "sizeBytes": 25544,
       "sha256": "8fb12f5ec5e3fcf218d9dae9e376847681a07b29c674e32efdda3410ef14ea55",
-      "url": "github://GURSHARN219/nit-path/main/banis/TAV_PRASAD_SAVAIYE.json"
+      "url": "github://GURSHARN219/nit-path/main/banis/TAV_PRASAD_SAVAIYE.json",
+      "remoteAudioPath": "bani_audio/opus/tavprasadsavaiye.opus",
+      "audioFormat": "opus",
+      "audioSizeBytes": 1340683,
+      "audioSha256": "7925f39b2eb5ab57824464ea8c611a8b462f1810c96fdabff64c9c3f4af85294",
+      "audioContentVersion": 1
     }
   ],
   "granths": [
@@ -402,52 +511,21 @@
       "verifiedAngCount": 0,
       "compositionBoundariesVerified": false,
       "status": "partial_unverified"
-    },
-    {
-      "id": "SRI_SARBLOH_GRANTH",
-      "displayName": "Sri Sarbloh Granth Sahib Ji",
-      "displayGurmukhi": "ਸ੍ਰੀ ਸਰਬਲੋਹ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
-      "contentType": "GRANTH",
-      "estimatedMinutes": 10,
-      "description": "Sri Sarbloh Granth compositions.",
-      "sourceGranth": "Sri Sarbloh Granth",
-      "storage": "ang_chunks",
-      "source": "Sarbloh",
-      "manifestPath": "bundled/granths/sri_sarbloh_granth/manifest.json",
-      "angDirectory": "bundled/granths/sri_sarbloh_granth/angs",
-      "expectedAngCount": 862,
-      "status": "partial_unverified"
-    },
-    {
-      "id": "GUR_PANTH_PRAKASH",
-      "displayName": "Gur Panth Prakash",
-      "displayGurmukhi": "ਗੁਰ ਪੰਥ ਪ੍ਰਕਾਸ਼",
-      "contentType": "GRANTH",
-      "estimatedMinutes": 10,
-      "description": "Gur Panth Prakash historical text.",
-      "sourceGranth": "Gur Panth Prakash",
-      "manifestPath": "bundled/granths/gur_panth_prakash/manifest.json",
-      "angDirectory": "bundled/granths/gur_panth_prakash/angs",
-      "expectedAngCount": 0,
-      "status": "partial_unverified"
-    },
-    {
-      "id": "GURU_PRATAP_SURAJ_GRANTH",
-      "displayName": "Guru Pratap Suraj Granth",
-      "displayGurmukhi": "ਗੁਰ ਪ੍ਰਤਾਪ ਸੂਰਜ ਗ੍ਰੰਥ",
-      "contentType": "GRANTH",
-      "estimatedMinutes": 10,
-      "description": "Guru Pratap Suraj Granth historical text.",
-      "sourceGranth": "Guru Pratap Suraj Granth",
-      "manifestPath": "bundled/granths/guru_pratap_suraj_granth/manifest.json",
-      "angDirectory": "bundled/granths/guru_pratap_suraj_granth/angs",
-      "expectedAngCount": 0,
-      "status": "partial_unverified"
     }
   ],
   "compositionIndex": {
     "path": "bundled/granths/composition_index.json",
     "status": "unresolved",
     "verifiedMappings": 0
+  },
+  "shabadsIndex": {
+    "manifestPath": "bundled/shabads/manifest.json",
+    "indexPath": "bundled/shabads/shabads_index.json",
+    "directory": "bundled/shabads/shabads/",
+    "count": 113
+  },
+  "sikhAtlas": {
+    "manifestPath": "bundled/sikh_atlas/manifest.json",
+    "directory": "bundled/sikh_atlas/"
   }
 }

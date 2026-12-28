@@ -1,0 +1,103 @@
+{
+  "items": [
+    {
+      "id": "guru_nanak_dev_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ",
+      "nameEnglish": "Guru Nanak Dev Ji",
+      "subtitle": "First Sikh Guru (1469–1539)",
+      "file": "guru_nanak_dev_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_nanak_dev_ji.json",
+      "sha256": "072a46e67d94a1320c593e9f4ef27c8b2d4adde5ebf0be647244a6987695cdad"
+    },
+    {
+      "id": "guru_angad_dev_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ",
+      "nameEnglish": "Guru Angad Dev Ji",
+      "subtitle": "Second Sikh Guru (1504–1552)",
+      "file": "guru_angad_dev_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_angad_dev_ji.json",
+      "sha256": "f5792de25f0fad60f4cdf85404fbe833c63d7392e976d244717aacce77ff33cb"
+    },
+    {
+      "id": "guru_amar_das_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ",
+      "nameEnglish": "Guru Amar Das Ji",
+      "subtitle": "Third Sikh Guru (1479–1574)",
+      "file": "guru_amar_das_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_amar_das_ji.json",
+      "sha256": "3fae7a184b15d1cd146827d9e82cd4299519bbe1e0c856b1d34b1ab52e7d6a62"
+    },
+    {
+      "id": "guru_ram_das_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ",
+      "nameEnglish": "Guru Ram Das Ji",
+      "subtitle": "Fourth Sikh Guru (1534–1581)",
+      "file": "guru_ram_das_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_ram_das_ji.json",
+      "sha256": "ddbfebf087683eac8f7b1251d9c017b814c322d5fb14e04c248fdd0871118adc"
+    },
+    {
+      "id": "guru_arjan_dev_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+      "nameEnglish": "Guru Arjan Dev Ji",
+      "subtitle": "Fifth Sikh Guru (1563–1606)",
+      "file": "guru_arjan_dev_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_arjan_dev_ji.json",
+      "sha256": "f7a4c48a93c0cf4d050646a5a988ff0fd0c8b0fae1f51a75c42f0023502914d1"
+    },
+    {
+      "id": "guru_hargobind_sahib_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ",
+      "nameEnglish": "Guru Hargobind Sahib Ji",
+      "subtitle": "Sixth Sikh Guru (1595–1644)",
+      "file": "guru_hargobind_sahib_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_hargobind_sahib_ji.json",
+      "sha256": "4732dce0fdc74a58526d8e10893c038d1585f607a4f1fb55d5b24c6d9c8d6335"
+    },
+    {
+      "id": "guru_har_rai_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ",
+      "nameEnglish": "Guru Har Rai Ji",
+      "subtitle": "Seventh Sikh Guru (1630–1661)",
+      "file": "guru_har_rai_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_har_rai_ji.json",
+      "sha256": "4e81c524885c9e6a7fe159ded2f3c05e1886f77fc2c395452fbeadc624c93533"
+    },
+    {
+      "id": "guru_har_krishan_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਸਾਹਿਬ ਜੀ",
+      "nameEnglish": "Guru Har Krishan Ji",
+      "subtitle": "Eighth Sikh Guru (1656–1664)",
+      "file": "guru_har_krishan_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_har_krishan_ji.json",
+      "sha256": "41569fdd40a6669a9dff2e8e82e3741a021b7878809d30dd3c0babf0fcb483f7"
+    },
+    {
+      "id": "guru_tegh_bahadur_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+      "nameEnglish": "Guru Tegh Bahadur Ji",
+      "subtitle": "Ninth Sikh Guru (1621–1675)",
+      "file": "guru_tegh_bahadur_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_tegh_bahadur_ji.json",
+      "sha256": "a4a422a0482ff4685567a7656827868637e0eafd835abf13b5c61ae96771454a"
+    },
+    {
+      "id": "guru_gobind_singh_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Guru Gobind Singh Ji",
+      "subtitle": "Tenth Sikh Guru (1666–1708)",
+      "file": "guru_gobind_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_gobind_singh_ji.json",
+      "sha256": "c9dad5fc03c9bbb620f91a7ee9d53626636d159d0b62d914f621d3a600829625"
+    },
+    {
+      "id": "guru_granth_sahib_ji",
+      "nameGurmukhi": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ",
+      "nameEnglish": "Guru Granth Sahib Ji",
+      "subtitle": "Eternal Living Guru",
+      "file": "guru_granth_sahib_ji.json",
+      "filePath": "bundled\/sikh_atlas\/gurus\/guru_granth_sahib_ji.json",
+      "sha256": "d6d2daea921ace8b1e7d870de6dbdabbbde20e88c8e73785f15b2cfddb5dc977"
+    }
+  ]
+}

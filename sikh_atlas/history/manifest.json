@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "khalsa_sajna",
+      "nameGurmukhi": "ਖ਼ਾਲਸਾ ਸਾਜਨਾ ਦਿਵਸ",
+      "nameEnglish": "Creation of the Khalsa (1699)",
+      "subtitle": "Vaisakhi at Anandpur Sahib",
+      "file": "khalsa_sajna.json",
+      "filePath": "bundled\/sikh_atlas\/history\/khalsa_sajna.json",
+      "sha256": "be207479ac36ad07ad87d58e3aff33bf61e50a450ec3e6a4f6cf15480231ec93"
+    },
+    {
+      "id": "saka_sirhind",
+      "nameGurmukhi": "ਸਾਕਾ ਸਰਹੰਦ",
+      "nameEnglish": "Saka Sirhind (1704)",
+      "subtitle": "Supreme Sacrifice of Chhoti Sahibzade",
+      "file": "saka_sirhind.json",
+      "filePath": "bundled\/sikh_atlas\/history\/saka_sirhind.json",
+      "sha256": "deb610fe6790f3552613a902906e5c586fa0dfc2423685b5202fe875fada37ac"
+    },
+    {
+      "id": "sikh_empire",
+      "nameGurmukhi": "ਸਿੱਖ ਰਾਜ • ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+      "nameEnglish": "Sikh Empire & Maharaja Ranjit Singh",
+      "subtitle": "Sarkar-i-Khalsa Era (1799–1849)",
+      "file": "sikh_empire.json",
+      "filePath": "bundled\/sikh_atlas\/history\/sikh_empire.json",
+      "sha256": "ea0f245854e8f0c8506b3d8f556ef53b2fff75bf69b74671ad06b4636c334978"
+    },
+    {
+      "id": "jallianwala_bagh",
+      "nameGurmukhi": "ਜੱਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ",
+      "nameEnglish": "Jallianwala Bagh Massacre (1919)",
+      "subtitle": "Amritsar Freedom Sacrifice",
+      "file": "jallianwala_bagh.json",
+      "filePath": "bundled\/sikh_atlas\/history\/jallianwala_bagh.json",
+      "sha256": "bdffaed37f705d77210544b4dfaa7c61aaf1fe86111f8a186470d0d3bb560e8c"
+    }
+  ]
+}

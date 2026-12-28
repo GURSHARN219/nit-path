@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "bhai_daya_singh_ji",
+      "nameGurmukhi": "ਭਾਈ ਦਇਆ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Bhai Daya Singh Ji",
+      "subtitle": "First Beloved One (Lahore)",
+      "file": "bhai_daya_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/bhai_daya_singh_ji.json",
+      "sha256": "dd011a672e6a286a777b44e250a5e05fbc8cdf64345e14df20612fb250255d0e"
+    },
+    {
+      "id": "bhai_dharam_singh_ji",
+      "nameGurmukhi": "ਭਾਈ ਧਰਮ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Bhai Dharam Singh Ji",
+      "subtitle": "Second Beloved One (Hastinapur)",
+      "file": "bhai_dharam_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/bhai_dharam_singh_ji.json",
+      "sha256": "369826da3afd8870e0ea23852a1fc46d6767299410dfec5a5eaebad8149f9355"
+    },
+    {
+      "id": "bhai_himmat_singh_ji",
+      "nameGurmukhi": "ਭਾਈ ਹਿੰਮਤ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Bhai Himmat Singh Ji",
+      "subtitle": "Third Beloved One (Puri)",
+      "file": "bhai_himmat_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/bhai_himmat_singh_ji.json",
+      "sha256": "c0dbc29bbbb72d4dd1a2606143a8edf8f95d6c6918f75ade022c0b0c585cf40b"
+    },
+    {
+      "id": "bhai_mohkam_singh_ji",
+      "nameGurmukhi": "ਭਾਈ ਮੁਹਕਮ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Bhai Mohkam Singh Ji",
+      "subtitle": "Fourth Beloved One (Dwarka)",
+      "file": "bhai_mohkam_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/bhai_mohkam_singh_ji.json",
+      "sha256": "e1be01958e7622ad046b89b32e32feb3678fc47d8e28e171c01a961385a8e030"
+    },
+    {
+      "id": "bhai_sahib_singh_ji",
+      "nameGurmukhi": "ਭਾਈ ਸਾਹਿਬ ਸਿੰਘ ਜੀ",
+      "nameEnglish": "Bhai Sahib Singh Ji",
+      "subtitle": "Fifth Beloved One (Bidar)",
+      "file": "bhai_sahib_singh_ji.json",
+      "filePath": "bundled\/sikh_atlas\/panj_pyare\/bhai_sahib_singh_ji.json",
+      "sha256": "d75c65af31ce97342a573ac2e61260e93eb9a43fe388aea7e676fd78d4aca330"
+    }
+  ]
+}
